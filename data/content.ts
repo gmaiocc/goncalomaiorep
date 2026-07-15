@@ -1,7 +1,7 @@
 export const siteConfig = {
-  name: "Goncalo Serafim Maio",
-  title: "Risk Analyst & Market Strategist",
-  bio: "Business Management & Computer Science student with strong analytical skills. Experienced in market analysis, risk assessment, and data-driven research, with a keen interest in banking, financial markets, and macroeconomic trends.",
+  name: "Gonçalo Serafim Maio",
+  title: "Financial Markets & Trading Enthusiast",
+  bio: "Business Management & Computer Science graduate with a hybrid, analytical profile. Interested in Financial Markets, FX and Fixed Income, combining technical skills and data analysis with a strong focus on risk and market dynamics.",
   email: "goncalomaioo@gmail.com",
   location: "Lisbon, Portugal",
   socials: {
@@ -29,18 +29,18 @@ export const experience = [
   {
     company: "BNP PARIBAS",
     role: "DRIVE Mentoring Program",
-    period: "01/2026 - Present",
+    period: "01/2026 - 05/2026",
     location: "Lisbon, Portugal",
     description:
-      "Participating in a structured mentoring program, gaining insights into banking operations, financial markets, and career development through guidance from industry professionals.",
+      "Participated in a structured mentoring program focused on banking operations, financial markets, and electronic trading, gaining insights through guidance from industry professionals.",
   },
   {
     company: "ITIC - ISCTE Trading & Investment Club",
     role: "Trading Department Member",
-    period: "10/2025 - Present",
+    period: "10/2025 - 06/2026",
     location: "Lisbon, Portugal",
     description:
-      "Active member of the trading department, contributing to market research and analysis, participating in investment discussions and developing trading strategies.",
+      "Member of the trading department, contributing to market research and analysis, participating in investment discussions and following FX and derivatives markets.",
   },
 ]
 
