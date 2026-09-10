@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "Gonçalo Serafim Maio",
-  title: "Financial Markets & Trading Enthusiast",
-  bio: "Business Management & Computer Science graduate with a hybrid, analytical profile. Interested in Financial Markets, FX and Fixed Income, combining technical skills and data analysis with a strong focus on risk and market dynamics.",
+  title: "Financial Markets Enthusiast",
+  bio: "Computer Science & Business Management graduate with a hybrid, analytical profile. Interested in financial markets and portfolio analysis, combining technical skills and data analysis with a strong focus on risk and market dynamics.",
   email: "goncalomaioo@gmail.com",
   location: "Lisbon, Portugal",
   socials: {
@@ -14,7 +14,7 @@ export const education = [
   {
     institution: "NOVA IMS - Information Management School",
     degree: "Master's in Risk Management",
-    period: "09/2026 - 02/2028",
+    period: "09/2026 - 06/2028",
     location: "Lisbon, Portugal",
   },
   {
